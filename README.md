@@ -67,32 +67,6 @@ Frontend runs on `http://localhost:5173` and proxies API calls to the backend au
 
 ---
 
-## Project Structure
-
-```
-TrimIT/
-├── backend/
-│   └── src/main/java/com/trimit/app/
-│       ├── controller/
-│       ├── service/
-│       ├── repository/
-│       ├── entity/
-│       ├── dto/
-│       ├── security/
-│       ├── config/
-│       ├── exception/
-│       ├── mapper/
-│       └── util/
-├── frontend/
-│   └── src/
-│       ├── components/
-│       ├── pages/
-│       ├── services/
-│       ├── store/
-│       └── hooks/
-└── docker-compose.yml
-```
-
 ---
 
 ## Running Tests
@@ -105,18 +79,3 @@ mvn test
 Covers authentication, URL service, analytics, redirect logic, and utility classes (~27 tests).
 
 ---
-
-## Environment Variables
-
-The defaults in `docker-compose.yml` work out of the box. For custom deployments:
-
-| Variable | Description | Default |
-|----------|-------------|---------|
-| `DB_HOST` | PostgreSQL host | `localhost` |
-| `DB_NAME` | Database name | `trimitdb` |
-| `DB_USER` | Database user | `trimit` |
-| `DB_PASS` | Database password | `trimit123` |
-| `REDIS_HOST` | Redis host | `localhost` |
-| `JWT_SECRET` | JWT signing key | see `application.yml` |
-| `JWT_EXPIRY_MS` | Token expiry in ms | `86400000` (24h) |
-| `BASE_URL` | Public base URL for short links | `http://localhost:8080` |
